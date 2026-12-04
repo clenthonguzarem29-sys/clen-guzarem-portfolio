@@ -689,6 +689,69 @@ footer a{color:var(--gold)}
     grid-template-columns: 1fr;
   }
 }
+  /* Education, training and credential cards */
+.credentials-info {
+  margin-bottom: 34px;
+  align-items: stretch;
+}
+
+.credential-gallery-title {
+  margin-bottom: 16px;
+  color: var(--white);
+}
+
+.credential-proof-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.credential-proof-card {
+  min-width: 0;
+  padding: 14px;
+  background: rgba(255, 255, 255, .045);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.credential-proof-card h3 {
+  min-height: 2.8em;
+  margin-bottom: 10px;
+  font-size: .9rem;
+}
+
+.credential-proof-card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  padding: 6px;
+  background: #fff;
+  border-radius: 5px;
+}
+
+.credential-proof-card p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: .75rem;
+  line-height: 1.5;
+}
+
+.credential-proof-card a {
+  color: var(--gold);
+}
+
+@media (max-width: 900px) {
+  .credential-proof-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .credential-proof-grid {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
 </head>
 
@@ -1362,6 +1425,20 @@ footer a{color:var(--gold)}
       </div>
     </div>
     <div class="card">
+  <h3>Web Tools &amp; Systems — Developing</h3>
+  <p class="muted small">
+    Building familiarity through self-directed website and operations-system projects.
+  </p>
+  <div class="tag-list">
+    <span class="tag">Visual Studio Code</span>
+    <span class="tag">Git Bash</span>
+    <span class="tag">GitHub</span>
+    <span class="tag">Vercel</span>
+    <span class="tag">Supabase</span>
+    <span class="tag">Obsidian</span>
+  </div>
+</div>
+    <div class="card">
       <h3>Campaign Responsibilities</h3>
       <ul class="small" style="padding-left:18px;margin-top:10px">
         <li>Campaign setup, structure, monitoring, and optimization.</li>
@@ -1597,63 +1674,76 @@ footer a{color:var(--gold)}
 </div>
 </section>
 
-<!-- CERTIFICATES -->
+<!-- EDUCATION, TRAINING & CREDENTIALS -->
 <section id="credentials">
-<div class="container">
-  <p class="eyebrow">Education & Professional Development</p>
-  <h2>Certifications & <span class="accent">Training</span></h2>
-  <p class="section-intro">Professional qualifications, training subjects, and additional credentials.</p>
+  <div class="container">
+    <p class="eyebrow">Education &amp; Professional Development</p>
+    <h2>Education, Training &amp; <span class="accent">Recognition</span></h2>
+    <p class="section-intro">
+      My education, completed training, and selected credentials.
+    </p>
 
-  <div class="grid-2">
-    <div class="credential-card">
-      <h3>Google Analytics (GA4)</h3>
-      <p>Google Analytics certification.</p>
+    <div class="grid-2 credentials-info">
+      <div class="credential-card">
+        <h3>Bachelor of Business Administration</h3>
+        <p>Major in Management · Silliman University, Dumaguete</p>
+      </div>
+
+      <div class="credential-card">
+        <h3>Outsourced Doers / Doneverse MyTraining Program</h3>
+        <p>
+          Digital Marketing Foundations · Virtual Assistant Foundations ·
+          Administration Support · Marketing Design · Marketing Funnels ·
+          Email Marketing · Social Media Management
+        </p>
+      </div>
     </div>
-    <div class="credential-card">
-      <h3>Google Ads Search</h3>
-      <p>Google Ads Search certification.</p>
+
+    <h3 class="credential-gallery-title">Certificates &amp; Recognition</h3>
+
+    <div class="credential-proof-grid">
+      <article class="credential-proof-card">
+        <h3>EF SET C1 Advanced</h3>
+        <img
+          src="assets/proofs/EF%20SET%20Certificate%20Clen%20Thon%20Guzarem%20-%20C1%20ADVANCED.png"
+          alt="EF SET certificate showing C1 Advanced English proficiency"
+          loading="lazy"
+        >
+        <p>Overall score: 67/100 · <a href="https://cert.efset.org/xztfKu" target="_blank" rel="noopener">Verify certificate ↗</a></p>
+      </article>
+
+      <article class="credential-proof-card">
+        <h3>Peak Outsourcing — Top Performer</h3>
+        <img
+          src="assets/proofs/Peak%20Outsourcing%20Top%20Performer%20Cert.png"
+          alt="Peak Outsourcing Top Performer certificate"
+          loading="lazy"
+        >
+        <p>April 2024 · Performance score: 99.81%</p>
+      </article>
+
+      <article class="credential-proof-card">
+        <h3>TTEC — Top in IR</h3>
+        <img
+          src="assets/proofs/TTEC%20Top%20in%20IR%20cer.png"
+          alt="TTEC Top in IR recognition certificate"
+          loading="lazy"
+        >
+        <p>Q1 2018 · IR score: 99.52%</p>
+      </article>
+
+      <article class="credential-proof-card">
+        <h3>TTEC — Top in NPS</h3>
+        <img
+          src="assets/proofs/TTEC%20Top%20in%20NPS.png"
+          alt="TTEC Top in NPS recognition certificate"
+          loading="lazy"
+        >
+        <p>Q1 2018 · NPS score: 98.78%</p>
+      </article>
     </div>
-    <div class="credential-card">
-      <h3>Google Ads Shopping</h3>
-      <p>Google Ads Shopping certification.</p>
-    </div>
-    <div class="credential-card">
-      <h3>Google Tag Manager Fundamentals</h3>
-      <p>Google Tag Manager Fundamentals certification.</p>
-    </div>
-  
-<!-- CERTIFICATE IMAGE GALLERY -->
-
-  <div style="background:#071A3A;border-radius:14px;padding:20px;color:white;">
-    <h3>Peak Outsourcing — Top Performer</h3>
-    <img src="assets/proofs/Peak%20Outsourcing%20Top%20Performer%20Cert.png" alt="Peak Outsourcing Top Performer Certificate" style="width:100%;height:auto;background:white;border-radius:8px;">
   </div>
-
-  <div style="background:#071A3A;border-radius:14px;padding:20px;color:white;">
-    <h3>TTEC — Top in IR</h3>
-    <img src="assets/proofs/TTEC%20Top%20in%20IR%20cer.png" alt="TTEC Top in IR Certificate" style="width:100%;height:auto;background:white;border-radius:8px;">
-  </div>
-
-  <div style="background:#071A3A;border-radius:14px;padding:20px;color:white;">
-    <h3>TTEC — Top in NPS</h3>
-    <img src="assets/proofs/TTEC%20Top%20in%20NPS.png" alt="TTEC Top in NPS Certificate" style="width:100%;height:auto;background:white;border-radius:8px;">
-  </div>
-    
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:30px;">
-
-  <div style="background:#071A3A;border:2px solid #F28C28;border-radius:14px;padding:20px;color:white;">
-    <p style="color:#F5B335;font-weight:bold;">FEATURED ENGLISH PROFICIENCY CREDENTIAL</p>
-    <h3>EF SET C1 Advanced</h3>
-    <img src="assets/proofs/EF%20SET%20Certificate%20Clen%20Thon%20Guzarem%20-%20C1%20ADVANCED.png" alt="EF SET C1 Advanced Certificate" style="width:100%;height:auto;background:white;border-radius:8px;">
-    <p>Overall: 67/100 — C1 Advanced</p>
-    <p>Reading: 71 — C2 | Listening: 63 — C1</p>
-    <a href="https://cert.efset.org/xztfKu" target="_blank" style="color:#F5B335;">Verify Certificate</a>
-  </div>
-  
-</div>
-<!-- END CERTIFICATE IMAGE GALLERY -->
-
-</section>
+</section>   
 
 <!-- RECOGNITION -->
 <section class="light-section" id="recognition">
