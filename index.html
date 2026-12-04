@@ -178,6 +178,12 @@ nav{min-height:76px;display:flex;align-items:center;justify-content:space-betwee
   color: #596579;
 }
 
+/* Volleyball photo galleries */
+.sports-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:18px; }
+.sports-gallery figure { margin:0; }
+.sports-gallery img { display:block; width:100%; aspect-ratio:4 / 3; object-fit:cover; border-radius:8px; }
+.sports-gallery figcaption { margin-top:5px; font-size:.8rem; color:#B7C9DF; }
+@media (max-width:620px) { .sports-gallery { gap:8px; } }
 /* Image enlargement viewer */
 #proofLightbox {
   width: min(94vw, 1100px);
@@ -1483,7 +1489,13 @@ footer a{color:var(--gold)}
       <h3>Sports Officiating</h3>
       <p class="muted small">Served as technical official at 16 listed tournaments from 2022 to 2025, including Palarong Pambansa 2024, SCUAA 2023, RSCUAA 2025 and ISAC 2024. Officiated the Governor Gwen Garcia Unity Volleyball Cup (2022 and 2023), the Lapu-Lapu City and Mandaue City Mayor’s Cups (2025), and DERESA 2023.</p>
       <p class="accent small"><strong>PNVF — Philippine National Volleyball Federation</strong></p>
-      <p class="muted small">National Referee Level III · 2021 – Present</p>
+      <p class="muted small">National Referee Level III · 2021 – Present</p>      <div class="sports-gallery" aria-label="Volleyball officiating photos">
+        <figure><img src="assets/proofs/Officiating%20Asset%20001.jpg" alt="Clen officiating volleyball" loading="lazy"><figcaption>Officiating photo 1</figcaption></figure>
+        <figure><img src="assets/proofs/Officiating%20Asset%20002.jpg" alt="Clen officiating volleyball" loading="lazy"><figcaption>Officiating photo 2</figcaption></figure>
+        <figure><img src="assets/proofs/Officiating%20Asset%20003.jpg" alt="Clen officiating volleyball" loading="lazy"><figcaption>Officiating photo 3</figcaption></figure>
+        <figure><img src="assets/proofs/Officiating%20Asset%20004.jpg" alt="Clen officiating volleyball" loading="lazy"><figcaption>Officiating photo 4</figcaption></figure>
+        <figure><img src="assets/proofs/Officiating%20Asset%20005.jpg" alt="Clen officiating volleyball" loading="lazy"><figcaption>Officiating photo 5</figcaption></figure>
+      </div>
     </div>
     <div class="card">
       <h3>Founder and Head Coach</h3>
@@ -1493,7 +1505,13 @@ footer a{color:var(--gold)}
         <li>Coached Team SAVA at the Dumanjug Open Volleyball Tournament.</li>
         <li>Coached the Southside Volleyball Team to three championships in the OLC Bato Fiesta League.</li>
         <li>Served as conditioning coach for Santander’s men’s and women’s teams at the 11th GuvCup (2023), and coached Santander Cebu’s women’s team at the 2022 GuvCup.</li>
-      </ul>
+      </ul>      <div class="sports-gallery" aria-label="Volleyball coaching photos">
+        <figure><img src="assets/proofs/Coaching%20Asset%20001.jpg" alt="Clen coaching volleyball" loading="lazy"><figcaption>Coaching photo 1</figcaption></figure>
+        <figure><img src="assets/proofs/Coaching%20Asset%20002.jpg" alt="Clen coaching volleyball" loading="lazy"><figcaption>Coaching photo 2</figcaption></figure>
+        <figure><img src="assets/proofs/Coaching%20Asset%20003.jpg" alt="Clen coaching volleyball" loading="lazy"><figcaption>Coaching photo 3</figcaption></figure>
+        <figure><img src="assets/proofs/Coaching%20Asset%20004.jpg" alt="Clen coaching volleyball" loading="lazy"><figcaption>Coaching photo 4</figcaption></figure>
+        <figure><img src="assets/proofs/Coaching%20Asset%20005.jpg" alt="Clen coaching volleyball" loading="lazy"><figcaption>Coaching photo 5</figcaption></figure>
+      </div>
     </div>
   </div>
 </div>
@@ -1550,7 +1568,6 @@ footer a{color:var(--gold)}
   <img id="proofLightboxImage" src="" alt="">
 </dialog>
 
-<script>
 <script>
 document.getElementById("year").textContent = new Date().getFullYear();
 
