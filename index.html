@@ -661,6 +661,34 @@ footer a{color:var(--gold)}
     height: 88px;
   }
 }
+  #resources {
+  padding: 48px 0;
+}
+
+#resources .section-intro {
+  margin-bottom: 22px;
+}
+
+#resources .resource-list {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+#resources .resource {
+  padding: 14px 16px;
+}
+
+@media (max-width: 900px) {
+  #resources .resource-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  #resources .resource-list {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
 </head>
 
@@ -1725,20 +1753,47 @@ footer a{color:var(--gold)}
 
 <!-- PROFESSIONAL LINKS -->
 <section class="light-section" id="resources">
-<div class="container">
-  <p class="eyebrow">Professional Resources</p>
-  <h2>My Professional <span class="accent">Links</span></h2>
-  <p class="section-intro">Recruiters and potential clients can use these links to learn more about my background, communication, and work readiness.</p>
+  <div class="container">
+    <p class="eyebrow">Professional Resources</p>
+    <h2>Explore My <span class="accent">Profile</span></h2>
+    <p class="section-intro">
+      View my professional background, experience, and introduction.
+    </p>
 
-  <div class="resource-list">
-    <div class="resource"><strong>LinkedIn Profile</strong><a href="https://www.linkedin.com/in/clenguzarem" target="_blank" rel="noopener">linkedin.com/in/clenguzarem ↗</a></div>
-    <div class="resource"><strong>Facebook Page</strong><a href="https://www.facebook.com/clenguzarem.va" target="_blank" rel="noopener">facebook.com/clenguzarem.va ↗</a></div>
-    <div class="resource"><strong>Audio Self Introduction</strong><a href="https://vocaroo.com/1mnjTi3yLSS5" target="_blank" rel="noopener">Listen to my introduction ↗</a></div>
-    <div class="resource"><strong>Loom Video Introduction</strong><a href="https://www.loom.com/share/2fd40260e4514fc89ff20927639cbe4f" target="_blank" rel="noopener">Watch my video introduction ↗</a></div>
-    <div class="resource"><strong>Digital Growth & Operations Support CV</strong><a href="https://drive.google.com/file/d/1UtUtfMVFC2HlHOo2hrlTGD_l9rUlOjMQ/view?usp=sharing" target="_blank" rel="noopener">View my CV ↗</a></div>
-    <div class="resource"><strong>Speedtest & Computer Specifications</strong><a href="https://drive.google.com/drive/folders/1s5Rg1kPAitqjLdUNMIYu7OV1lGYkmVGN?usp=sharing" target="_blank" rel="noopener">View equipment and connectivity details ↗</a></div>
+    <div class="resource-list">
+      <div class="resource">
+        <strong>LinkedIn Profile</strong>
+        <a href="https://www.linkedin.com/in/clenguzarem"
+           target="_blank" rel="noopener">
+          View my profile ↗
+        </a>
+      </div>
+
+      <div class="resource">
+        <strong>Professional CV</strong>
+        <a href="https://drive.google.com/file/d/1UtUtfMVFC2HlHOo2hrlTGD_l9rUlOjMQ/view?usp=sharing"
+           target="_blank" rel="noopener">
+          View my CV ↗
+        </a>
+      </div>
+
+      <div class="resource">
+        <strong>Video Introduction</strong>
+        <a href="https://www.loom.com/share/2fd40260e4514fc89ff20927639cbe4f"
+           target="_blank" rel="noopener">
+          Watch my introduction ↗
+        </a>
+      </div>
+
+      <div class="resource">
+        <strong>Facebook Page</strong>
+        <a href="https://www.facebook.com/clenguzarem.va"
+           target="_blank" rel="noopener">
+          View my page ↗
+        </a>
+      </div>
+    </div>
   </div>
-</div>
 </section>
 
 <!-- CONTACT -->
